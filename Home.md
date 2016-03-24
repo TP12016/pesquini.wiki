@@ -16,5 +16,6 @@
 - [[Class]]
 - [[Method]]
 - [[Variables]]
+- [[Comments]]
 
 
