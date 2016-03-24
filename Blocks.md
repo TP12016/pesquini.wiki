@@ -8,6 +8,7 @@
 * Blocks with more than one line should start with "do" and close with "end".
 * Maintain the two spaces in the block scope.
 
-        Example: it "should not return other enterprise" do
-                   expect( @e.refresh! ).not_to eq( @enterprise );
-                 end  
+        Example: RSpec.configure do |config|
+                   config.fixture_path = "#{::Rails.root}/spec/fixtures" 
+                   config.use_transactional_fixtures = true
+                 end
