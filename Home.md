@@ -17,5 +17,6 @@
 - [[Method]]
 - [[Variables]]
 - [[Comments]]
+- [[Blocks]]
 
 
