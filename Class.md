@@ -1,6 +1,6 @@
 ### Class name
 
-* The name of a class has to start with uppercase
+* The name of a class has to start with an uppercase letter
 
         Example: class State
 
