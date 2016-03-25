@@ -73,6 +73,7 @@
   # good
   FooError = Class.new(StandardError)
   ```
+
 ## CLASSES
 
 ### Class name
