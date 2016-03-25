@@ -17,9 +17,9 @@
 * In class scope, start giving two spaces.
 
     ```Ruby
-        Example: class UsersController < ApplicationController
-                   def new
-                     @user = User.new
-                   end
-                 end
+    Example: class UsersController < ApplicationController
+               def new
+                 @user = User.new
+               end
+             end
     ```
