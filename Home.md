@@ -20,6 +20,7 @@
 * [Comments](#comments)
 * [Blocks](#blocks)
 * [Constant](#constant)
+* [Hashes](#hashes)
 
 
 
@@ -191,17 +192,19 @@
     ```
 
 ## BLOCKS
-### Blocks
+### One line Block
 
 * One line blocks should use keys to surround them.
 * Leave space between the instructions inside and out and the keys.
 
     ```Ruby
-        Example: f.html { render :template => "errors/404", :status => 404 }
-    ```
+        Example:  it { should respond_to(:cnpj) }    
+    ```   
+
+### Multiple lines Block
 
 * Blocks with more than one line should start with `do` and close with `end`.
-* Maintain the two spaces in the block scope.
+* Maintain the two spaces indentation in the block scope.
 
     ```Ruby
         Example: RSpec.configure do |config|
@@ -211,3 +214,13 @@
     ```
 
 ## CONSTANT
+## HASHES
+
+* Should not leave space in between the words and the keys.
+* And leave one space between the words and the `=>` sign.
+* In case of using common, leave one space after it.
+
+    ```Ruby
+        Example:  f.html{render :template => "errors/404", :status => 404}    
+    ```
+  
