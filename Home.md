@@ -126,8 +126,8 @@
 ### Comments
 
 * The comments should be written in english.
-* Comments in a single line should use "#".
-* Give a space after the "#".
+* Comments in a single line should use `#`.
+* Give a space after the `#`.
 * Start the comment with a upper case letter.
 
     ```Ruby
@@ -136,9 +136,9 @@
     ```
 
 
-* Comments in over one line should use "=begin" and "=end".
-* "=begin" and "=end" has to stay alone in the line.
-* Don't use space between "=" and "begin" or "end"
+* Comments in over one line should use `=begin` and `=end`.
+* `=begin` and `=end` has to stay alone in the line.
+* Don't use space between `=` and `begin` or `end`
 
     ```Ruby
         Example: =begin
@@ -168,7 +168,7 @@
         Example: f.html { render :template => "errors/404", :status => 404 }
     ```
 
-* Blocks with more than one line should start with "do" and close with "end".
+* Blocks with more than one line should start with `do` and close with `end`.
 * Maintain the two spaces in the block scope.
 
     ```Ruby
