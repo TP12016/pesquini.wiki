@@ -9,3 +9,4 @@
 * [Comments](#comments)
 * [Blocks](#blocks)
 * [Constant](#constant)
+* [Hashes](#hashes)
