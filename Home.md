@@ -18,5 +18,6 @@
 - [[Variables]]
 - [[Comments]]
 - [[Blocks]]
+- [[Constant]]
 
 
