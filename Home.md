@@ -93,7 +93,7 @@
 
 ### Spaces
 
-* In class scope, start giving two spaces.
+* In class scope, start giving two spaces to indentation.
 
     ```Ruby
     Example: class UsersController < ApplicationController
@@ -110,22 +110,23 @@
 * If it has more than one word, they have to be separated by an underline.
 
     ```Ruby
-    Example: def last_sanction, def payment_after_sanction?
+        Example: def last_sanction, def payment_after_sanction?
     ```
 
 * All methods should be followed by parentheses, unless it's a kernel method.
 * Even if it doesn't has an argument.
 
     ```Ruby
-    Example: def last_sanction(), def payment_after_sanction?()
+        Example: def last_sanction(), def payment_after_sanction?()
     ```
+
 ### Method argument
 
 * Method argument should have space in between the parentheses.
 * And none space between the method name and the parentheses of the argument.
 
     ```Ruby
-    Example:  def self.enterprise_position( enterprise )
+        Example:  def self.enterprise_position( enterprise )
     ```
 
 * Argument's name should also start with lowercase letter.
@@ -137,7 +138,7 @@
 
 ### Spaces
 
-* Start the scope of a method giving two spaces.
+* Start the scope of a method giving two spaces to indentation.
 
     ```Ruby
         Example: def new()
