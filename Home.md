@@ -18,7 +18,6 @@
 * [Method](#method)
 * [Variables](#variables)
 * [Comments](#comments)
-  * [Comment Annotations](#comment-annotations)
 * [Blocks](#blocks)
 * [Constant](#constant)
 
