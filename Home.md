@@ -76,33 +76,41 @@
 * Method's name should start with lowercase letter.
 * If it has more than one word, they have to be separated by an underline.
 
-        Example: def last_sanction, def payment_after_sanction?
+    ```Ruby
+    Example: def last_sanction, def payment_after_sanction?
+    ```
 
 * All methods should be followed by parentheses, unless it's a kernel method.
 * Even if it doesn't has an argument.
 
-         Example: def last_sanction(), def payment_after_sanction?()
-
+    ```Ruby
+    Example: def last_sanction(), def payment_after_sanction?()
+    ```
 ### Method argument
 
 * Method argument should have space in between the parentheses.
 * And none space between the method name and the parentheses of the argument.
 
-        Example:  def self.enterprise_position( enterprise )
+    ```Ruby
+    Example:  def self.enterprise_position( enterprise )
+    ```
 
 * Argument's name should also start with lowercase letter.
 * And be separated by underline if it has more than one word.
 
-        Example: cookies.delete( :remember_token )
+    ```Ruby
+    Example: cookies.delete( :remember_token )
+    ```
 
 ### Spaces
 
 * Start the scope of a method giving two spaces.
 
+    ```Ruby
         Example: def new()
                    @user = User.new
                  end
-
+    ```
 
 ## VARIABLES
 ## Variable Name
@@ -110,8 +118,10 @@
 * Variable name should start with lower case letter.
 * And if it's more than one word be separated with an underline.
 
+    ```Ruby
         Example: @current_user = user, @user = User.new
-                 
+    ```
+          
 ## COMMENTS
 ### Comments
 
@@ -120,29 +130,33 @@
 * Give a space after the "#".
 * Start the comment with a upper case letter.
 
+    ```Ruby
         Example: # Load the Rails application.
                  require File.expand_path('../application', __FILE__)
-
+    ```
 
 
 * Comments in over one line should use "=begin" and "=end".
 * "=begin" and "=end" has to stay alone in the line.
 * Don't use space between "=" and "begin" or "end"
 
+    ```Ruby
         Example: =begin
                  Require the gems listed in Gemfile, including any gems
                  you've limited to :test, :development, or :production.
                  =end
                  Bundler.require( *Rails.groups )
+    ```
 
 * Always jump one line between the comment and the line above.
 
+     ```Ruby
         Example: # Load the Rails application.
                  require File.expand_path( '../application', __FILE__ )
 
                  # Initialize the Rails application.
                  Rails.application.initialize!
-
+    ```
 
 ## BLOCKS
 ### Blocks
@@ -150,15 +164,18 @@
 * One line blocks should use keys to surround them.
 * Leave space between the instructions inside and out and the keys.
 
+    ```Ruby
         Example: f.html { render :template => "errors/404", :status => 404 }
+    ```
 
 * Blocks with more than one line should start with "do" and close with "end".
 * Maintain the two spaces in the block scope.
 
+    ```Ruby
         Example: RSpec.configure do |config|
                    config.fixture_path = "#{::Rails.root}/spec/fixtures" 
                    config.use_transactional_fixtures = true
                  end
-
+    ```
 
 ## CONSTANT
