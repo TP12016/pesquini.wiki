@@ -22,6 +22,7 @@
 * [Constant](#constant)
 * [Hashes](#hashes)
 * [Symbols](#symbols)
+* [Control Flow](#control flow)
 
 ## Source Code Layout
 * Use soft-tabs with a two space indent.
@@ -239,5 +240,24 @@
     ```Ruby
     :cnpj, :corporate_name   
     ```
- 
+
+## Control Flow
+
+* Use the two space indentation in control flow.
+* Leave one space from the operators, before and after.
+* Align the `if`, `else`, etc.
+
+    ```Ruby
+    if a.payments_sum == enterprise.payments_sum
+      return index + 1 
+    end
+    ```
+
+    ```Ruby
+    if params[:q].nil?
+      @search = Enterprise.search(params[:q].try(:merge, m: 'or'))
+    else
+      params[:q][:cnpj_eq] = params[:q][:corporate_name_cont]
+    end
+    ```   
   
