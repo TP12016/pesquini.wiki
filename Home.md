@@ -21,8 +21,7 @@
 * [Blocks](#blocks)
 * [Constant](#constant)
 * [Hashes](#hashes)
-
-
+* [Symbols](#symbols)
 
 ## Source Code Layout
 * Use soft-tabs with a two space indent.
@@ -230,4 +229,14 @@
     ```Ruby
         Example:  f.html{render :template => "errors/404", :status => 404}    
     ```
+
+## Symbols
+
+* Should be written with lower case letter.
+* In case of more than one word, split them with `_`.
+
+    ```Ruby
+        Example:  :cnpj, :corporate_name   
+    ```
+ 
   
