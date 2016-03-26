@@ -79,7 +79,7 @@
 
 ### Class name
 
-* The name of a class should start with an uppercase letter.
+* The name of a class should start with an upper case letter.
 
     ```Ruby        
     Example: class State
@@ -106,7 +106,7 @@
 ## METHOD
 ### Method name
 
-* Method's name should start with lowercase letter.
+* Method's name should start with lower case letter.
 * If it has more than one word, they have to be separated by an underline.
 
     ```Ruby
@@ -162,7 +162,7 @@
 * The comments should be written in english.
 * Comments in a single line should use `#`.
 * Give a space after the `#`.
-* Start the comment with a upper case letter.
+* Start the comment with an upper case letter.
 
     ```Ruby
         Example: # Load the Rails application.
@@ -216,6 +216,11 @@
     ```
 
 ## CONSTANT
+
+* Constant should start with an upper case letter.
+* In case of more than one word, use the camel case standard.
+* The name can use underline.
+
 ## HASHES
 
 * Should not leave space in between the words and the keys.
