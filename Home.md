@@ -22,7 +22,7 @@
 * [Constant](#constant)
 * [Hashes](#hashes)
 * [Symbols](#symbols)
-* [Control Flow](#control flow)
+* [Control Flow](#controlflow)
 
 ## Source Code Layout
 * Use soft-tabs with a two space indent.
