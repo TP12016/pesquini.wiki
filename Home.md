@@ -81,13 +81,13 @@
 * The name of a class should start with an upper case letter.
 
     ```Ruby        
-    Example: class State
+    class State
     ```
 
 * And has to use CamelCase standard.
 
     ```Ruby    
-    Example: class SanctionType
+    class SanctionType
     ```
 
 ### Spaces
@@ -95,28 +95,28 @@
 * In class scope, start giving two spaces to indentation.
 
     ```Ruby
-    Example: class UsersController < ApplicationController
-               def new
-                 @user = User.new
-               end
-             end
+    class UsersController < ApplicationController
+      def new
+        @user = User.new
+      end
+    end
     ```
 
 ## METHOD
 ### Method name
 
 * Method's name should start with lower case letter.
-* If it has more than one word, they have to be separated by an underline.
+* If it has more than one word, split them with `_`.
 
     ```Ruby
-        Example: def last_sanction, def payment_after_sanction?
+    def last_sanction, def payment_after_sanction?
     ```
 
 * All methods should be followed by parentheses, unless it's a kernel method.
 * Even if it doesn't has an argument.
 
     ```Ruby
-        Example: def last_sanction(), def payment_after_sanction?()
+    def last_sanction(), def payment_after_sanction?()
     ```
 
 ### Method argument
@@ -125,14 +125,14 @@
 * And none space between the method name and the parentheses of the argument.
 
     ```Ruby
-        Example:  def self.enterprise_position( enterprise )
+    def self.enterprise_position( enterprise )
     ```
 
 * Argument's name should also start with lowercase letter.
-* And be separated by underline if it has more than one word.
+* And split them with `_`, if it has more than one word.
 
     ```Ruby
-    Example: cookies.delete( :remember_token )
+    cookies.delete( :remember_token )
     ```
 
 ### Spaces
@@ -140,19 +140,20 @@
 * Start the scope of a method giving two spaces to indentation.
 
     ```Ruby
-        Example: def new()
-                   @user = User.new
-                 end
+    def new()
+      @user = User.new
+    end
     ```
 
 ## VARIABLES
 ## Variable Name
 
 * Variable name should start with lower case letter.
-* And if it's more than one word be separated with an underline.
+* And if it's more than one word, split them with `_`.
+* Always initialize the variables.
 
     ```Ruby
-        Example: @current_user = user, @user = User.new
+    @current_user = user, @user = User.new
     ```
           
 ## COMMENTS
@@ -164,8 +165,8 @@
 * Start the comment with an upper case letter.
 
     ```Ruby
-        Example: # Load the Rails application.
-                 require File.expand_path('../application', __FILE__)
+    # Load the Rails application.
+    require File.expand_path('../application', __FILE__)
     ```
 
 ### Multiple lines comment
@@ -175,21 +176,21 @@
 * Don't use space between `=` and `begin` or `end`
 
     ```Ruby
-        Example: =begin
-                 Require the gems listed in Gemfile, including any gems
-                 you've limited to :test, :development, or :production.
-                 =end
-                 Bundler.require( *Rails.groups )
+    =begin
+    Require the gems listed in Gemfile, including any gems
+    you've limited to :test, :development, or :production.
+    =end
+    Bundler.require( *Rails.groups )
     ```
 
 * Always jump one line between the comment and the line above.
 
      ```Ruby
-        Example: # Load the Rails application.
-                 require File.expand_path( '../application', __FILE__ )
+     # Load the Rails application.
+     require File.expand_path( '../application', __FILE__ )
 
-                 # Initialize the Rails application.
-                 Rails.application.initialize!
+     # Initialize the Rails application.
+     Rails.application.initialize!
     ```
 
 ## BLOCKS
@@ -199,7 +200,7 @@
 * Leave space between the instructions inside and out and the keys.
 
     ```Ruby
-        Example:  it { should respond_to(:cnpj) }    
+    it { should respond_to(:cnpj) }    
     ```   
 
 ### Multiple lines Block
@@ -208,17 +209,17 @@
 * Maintain the two spaces indentation in the block scope.
 
     ```Ruby
-        Example: RSpec.configure do |config|
-                   config.fixture_path = "#{::Rails.root}/spec/fixtures" 
-                   config.use_transactional_fixtures = true
-                 end
+    RSpec.configure do |config|
+      config.fixture_path = "#{::Rails.root}/spec/fixtures" 
+      config.use_transactional_fixtures = true
+    end
     ```
 
 ## CONSTANT
 
 * Constant should start with an upper case letter.
 * In case of more than one word, use the camel case standard.
-* The name can use underline.
+* The name can use `_`.
 
 ## HASHES
 
@@ -227,7 +228,7 @@
 * In case of using common, leave one space after it.
 
     ```Ruby
-        Example:  f.html{render :template => "errors/404", :status => 404}    
+    f.html{render :template => "errors/404", :status => 404}    
     ```
 
 ## Symbols
@@ -236,7 +237,7 @@
 * In case of more than one word, split them with `_`.
 
     ```Ruby
-        Example:  :cnpj, :corporate_name   
+    :cnpj, :corporate_name   
     ```
  
   
