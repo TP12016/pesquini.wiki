@@ -254,10 +254,12 @@
     ```
 
     ```Ruby
-    if params[:q].nil?
-      @search = Enterprise.search(params[:q].try(:merge, m: 'or'))
+    if user && user.authenticate( password )
+      sign_in user
+      redirect_to root_path
     else
-      params[:q][:cnpj_eq] = params[:q][:corporate_name_cont]
+      flash[:error] = "Login ou senha invalidos!"
+      render :new
     end
     ```   
   
