@@ -3,7 +3,7 @@
 ## Table of Contents
 
 * [Source Code Layout](#source-code-layout)
-* [Classes](#classes)
+* [Class](#class)
 * [Method](#method)
 * [Variables](#variables)
 * [Comments](#comments)
