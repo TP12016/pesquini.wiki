@@ -1,5 +1,3 @@
-### Style Sheet
-
 # Pesquini
 
 ### Integrantes
@@ -11,7 +9,8 @@
 |Marcelo Martins|13/0143928|
 |Ygor Torres|13/0138302|
 
-## Table of Contents
+## Style Sheet
+### Table of Contents
 
 * [Source Code Layout](#source-code-layout)
 * [Class](#class)
