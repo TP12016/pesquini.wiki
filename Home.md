@@ -12,16 +12,16 @@
 ## Style Sheet
 ### Table of Contents
 
-- [Source Code Layout](#source-code-layout)
-- [Class](#class)
-- [Method](#method)
-- [Variables](#variables)
-- [Comments](#comments)
-- [Blocks](#blocks)
-- [Constant](#constant)
-- [Hashes](#hashes)
-- [Symbols](#symbols)
-- [Control Flow](#control-flow)
+1. [Source Code Layout](#source-code-layout)
+2. [Class](#class)
+3. [Method](#method)
+4. [Variables](#variables)
+5. [Comments](#comments)
+6. [Blocks](#blocks)
+7. [Constant](#constant)
+8. [Hashes](#hashes)
+9. [Symbols](#symbols)
+10. [Control Flow](#control-flow)
 
 ## 1. Source Code Layout
 * Use soft-tabs with a two space indent.
