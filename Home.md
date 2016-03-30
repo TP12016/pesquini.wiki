@@ -12,18 +12,18 @@
 ## Style Sheet
 ### Table of Contents
 
-* [Source Code Layout](#source-code-layout)
-* [Class](#class)
-* [Method](#method)
-* [Variables](#variables)
-* [Comments](#comments)
-* [Blocks](#blocks)
-* [Constant](#constant)
-* [Hashes](#hashes)
-* [Symbols](#symbols)
-* [Control Flow](#control-flow)
+1. [Source Code Layout](#source-code-layout)
+2. [Class](#class)
+3. [Method](#method)
+4. [Variables](#variables)
+5. [Comments](#comments)
+6. [Blocks](#blocks)
+7. [Constant](#constant)
+8. [Hashes](#hashes)
+9. [Symbols](#symbols)
+10. [Control Flow](#control-flow)
 
-## Source Code Layout
+## 1. Source Code Layout
 * Use soft-tabs with a two space indent.
 * Keep lines fewer than 80 characters.
 * Never leave trailing whitespace.
@@ -74,9 +74,9 @@
   FooError = Class.new(StandardError)
   ```
 
-## CLASS
+## 2. CLASS
 
-### Class name
+### 2.1. Class name
 
 * The name of a class should start with an upper case letter.
 
@@ -90,7 +90,7 @@
     class SanctionType
     ```
 
-### Spaces
+### 2.2. Spaces
 
 * In class scope, start giving two spaces to indentation.
 
@@ -102,8 +102,8 @@
     end
     ```
 
-## METHOD
-### Method name
+## 3. METHOD
+### 3.1. Method name
 
 * Method's name should start with lower case letter.
 * If it has more than one word, split them with `_`.
@@ -119,7 +119,7 @@
     def last_sanction(), def payment_after_sanction?()
     ```
 
-### Method argument
+### 3.2. Method argument
 
 * Method argument should have space in between the parentheses.
 * And none space between the method name and the parentheses of the argument.
@@ -135,7 +135,7 @@
     cookies.delete( :remember_token )
     ```
 
-### Spaces
+### 3.3. Spaces
 
 * Start the scope of a method giving two spaces to indentation.
 
@@ -145,8 +145,8 @@
     end
     ```
 
-## VARIABLES
-## Variable Name
+## 4. VARIABLES
+## 4.1. Variable Name
 
 * Variable name should start with lower case letter.
 * And if it's more than one word, split them with `_`.
@@ -156,8 +156,8 @@
     @current_user = user, @user = User.new
     ```
           
-## COMMENTS
-### One line comment
+## 5. COMMENTS
+### 5.1. One line comment
 
 * The comments should be written in english.
 * Comments in a single line should use `#`.
@@ -169,7 +169,7 @@
     require File.expand_path('../application', __FILE__)
     ```
 
-### Multiple lines comment
+### 5.2. Multiple lines comment
 
 * Comments in over one line should use `=begin` and `=end`.
 * `=begin` and `=end` has to stay alone in the line.
@@ -193,8 +193,8 @@
      Rails.application.initialize!
     ```
 
-## BLOCKS
-### One line Block
+## 6. BLOCKS
+### 6.1 One line Block
 
 * One line blocks should use keys to surround them.
 * Leave space between the instructions inside and out and the keys.
@@ -203,7 +203,7 @@
     it { should respond_to(:cnpj) }    
     ```   
 
-### Multiple lines Block
+### 6.2 Multiple lines Block
 
 * Blocks with more than one line should start with `do` and close with `end`.
 * Maintain the two spaces indentation in the block scope.
@@ -215,13 +215,13 @@
     end
     ```
 
-## CONSTANT
+## 7. CONSTANT
 
 * Constant should start with an upper case letter.
 * In case of more than one word, use the camel case standard.
 * The name can use `_`.
 
-## HASHES
+## 8. HASHES
 
 * Should not leave space in between the words and the keys.
 * And leave one space between the words and the `=>` sign.
@@ -231,7 +231,7 @@
     f.html{render :template => "errors/404", :status => 404}    
     ```
 
-## Symbols
+## 9. Symbols
 
 * Should be written with lower case letter.
 * In case of more than one word, split them with `_`.
@@ -240,7 +240,7 @@
     :cnpj, :corporate_name   
     ```
 
-## Control Flow
+## 10. Control Flow
 
 * Use the two space indentation in control flow.
 * Leave one space from the operators, before and after.
