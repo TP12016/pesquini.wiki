@@ -1,5 +1,6 @@
-- [[ Home ]]
 - [[Lista de Variáveis]]
+
+- [[ Home ]]
 
 ## Table of Contents
 
