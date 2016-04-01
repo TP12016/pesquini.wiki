@@ -169,7 +169,7 @@
     require File.expand_path('../application', __FILE__)
     ```
 
-### Multiple lines comment
+### Multi-line comment
 
 * Comments in over one line should use `=begin` and `=end`.
 * `=begin` and `=end` has to stay alone in the line.
