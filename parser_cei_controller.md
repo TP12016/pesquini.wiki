@@ -39,8 +39,8 @@
     sanction_type # Varible tha keeps the sanction type data.
     state         # Varible tha keeps the state data.
     enterprise    # Varible tha keeps the enterprise data.
-    s             # Variable that keeps the state new created.
-    s             # Variable that keeps the sanction new created.
-    e             # Variable that keeps the enterprise new created.
+    s             # Variable that keeps the new state created.
+    s             # Variable that keeps the new sanction created.
+    e             # Variable that keeps the new enterprise created.
     c             # Variable that keeps the data saved.
 
