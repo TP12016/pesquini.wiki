@@ -16,7 +16,8 @@
 * [[user]]
 
 ### Helpers
-
+* [[application_helper]]
+* [[sessions_helper]]
 
 ### Controllers
 
