@@ -23,8 +23,8 @@
 ### Variable
 
     @@filename    # Variable that keeps the .csv file.
-    constante     # Use to run in the file and find the enterprises.
     url           # Keeps the site url. 
     data          # Read the url and enterprise cnpj.
     csv           # Parser the CSV.
     c             # Variable that keeps the data saved.
+    p             # Variable that keeps the new enterprise created.
