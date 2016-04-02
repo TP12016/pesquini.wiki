@@ -252,7 +252,6 @@
 
 ## 12. Control Flow
 
-* Use the two space indentation in control flow.
 * Leave one space from the operators, before and after.
 * Align the `if`, `else`, etc.
 
