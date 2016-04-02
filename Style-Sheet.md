@@ -1,27 +1,41 @@
 ## Style Sheet
 ### Table of Contents
 
-1. [Introduction](#introduction)(https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#1-introduction)
-2. [Source Code Layout](#source-code-layout)(https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#2-inspiration-of-standards)
-3. [Class](#class)
-4. [Method](#method)
-5. [Variables](#variables)
-6. [Comments](#comments)
-7. [Blocks](#blocks)
-8. [Constant](#constant)
-9. [Hashes](#hashes)
-10. [Symbols](#symbols)
-11. [Control Flow](#control-flow)
+[1. Introduction](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#1-introduction)  
+[2. Inspiration of Standards](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#2-inspiration-of-standards)  
+[3. Source Code Layout](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#source-code-layout)  
+[4. Class](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#4-class)    
+  >[4.1. Class name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#41-class-name)  
+  >[4.2. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#42-spaces)  
+
+[5. Method](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#5-method)  
+  >[5.1. Method name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#51-method-name)  
+  >[5.2. Method argument](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#52-method-argument)  
+  >[5.3. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#53-spaces-1)  
+
+[6. Variables Name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#6-variable-name)  
+[7. Comments](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#7-comments)  
+  >[7.1. One line comment](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#71-one-line-comment)  
+  >[7.2. Multi-line comment](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#72-multi-line-comment)  
+
+[8. Blocks](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#8-blocks)
+  >[8.1.One line Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#81-one-line-block))  
+  >[8.2. Multiple lines Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#82-multiple-lines-block)      
+   
+[9. Constant](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#9-constant)  
+[10. Hashes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#10-hashes)  
+[11. Symbols](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#11-symbols)  
+[12. Control Follow](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#12-control-flow)  
 
 ## 1. Introduction
   In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.
   
   This document brings the style sheet standard, that will be followed on **Pesquini**. When developers use the same pattern,the reading and visibility of the source code is more organized, improving the experience of the developer.
 
-## 2. Inspiration of standards
-  Our choices for style sheet were based on several sources. The sources are: The stylish utilized by Ruby community 
+## 2. Inspiration of Standards
+  Our choices for style sheet were based on several sources. The sources are: The stylish utilized by Ruby community, the book [Rails Tutorial](https://www.railstutorial.org/book), written by Michael Hartl, the book (Ruby Metaprogramming)[https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2], written by Paolo Perrota, the book (The Rails 3 Way)[http://www.amazon.com/exec/obidos/ASIN/0321601661/zenruby-20/ref=nosim/].
 
-## Source Code Layout
+## 3. Source Code Layout
 * Use soft-tabs with a two space indent.
 * Keep lines fewer than 80 characters.
 * Never leave trailing whitespace.
@@ -72,9 +86,9 @@
   FooError = Class.new(StandardError)
   ```
 
-## CLASS
+## 4. Class
 
-### Class name
+### 4.1. Class name
 
 * The name of a class should start with an upper case letter.
 
@@ -88,7 +102,7 @@
     class SanctionType
     ```
 
-### Spaces
+### 4.2. Spaces
 
 * In class scope, start giving two spaces to indentation.
 
@@ -100,8 +114,8 @@
     end
     ```
 
-## METHOD
-### Method name
+## 5. Method
+### 5.1. Method name
 
 * Method's name should start with lower case letter.
 * If it has more than one word, split them with `_`.
@@ -117,7 +131,7 @@
     def last_sanction(), def payment_after_sanction?()
     ```
 
-### Method argument
+### 5.2. Method argument
 
 * Method argument should have space in between the parentheses.
 * And none space between the method name and the parentheses of the argument.
@@ -133,7 +147,7 @@
     cookies.delete( :remember_token )
     ```
 
-### Spaces
+### 5.3. Spaces
 
 * Start the scope of a method giving two spaces to indentation.
 
@@ -143,8 +157,7 @@
     end
     ```
 
-## VARIABLES
-## Variable Name
+## 6. Variable Name
 
 * Variable name should start with lower case letter.
 * And if it's more than one word, split them with `_`.
@@ -154,8 +167,8 @@
     @current_user = user, @user = User.new
     ```
           
-## COMMENTS
-### One line comment
+## 7. Comments
+### 7.1 One line comment
 
 * The comments should be written in english.
 * Comments in a single line should use `#`.
@@ -167,7 +180,7 @@
     require File.expand_path('../application', __FILE__)
     ```
 
-### Multi-line comment
+### 7.2 Multi-line comment
 
 * Comments in over one line should use `=begin` and `=end`.
 * `=begin` and `=end` has to stay alone in the line.
@@ -191,8 +204,8 @@
      Rails.application.initialize!
     ```
 
-## BLOCKS
-### One line Block
+## 8. Blocks
+### 8.1 One line Block
 
 * One line blocks should use keys to surround them.
 * Leave space between the instructions inside and out and the keys.
@@ -201,7 +214,7 @@
     it { should respond_to(:cnpj) }    
     ```   
 
-### Multiple lines Block
+### 8.2 Multiple lines Block
 
 * Blocks with more than one line should start with `do` and close with `end`.
 * Maintain the two spaces indentation in the block scope.
@@ -213,13 +226,13 @@
     end
     ```
 
-## CONSTANT
+## 9. Constant
 
 * Constant should start with an upper case letter.
 * In case of more than one word, use the camel case standard.
 * The name can use `_`.
 
-## HASHES
+## 10. Hashes
 
 * Should not leave space in between the words and the keys.
 * And leave one space between the words and the `=>` sign.
@@ -229,7 +242,7 @@
     f.html{render :template => "errors/404", :status => 404}    
     ```
 
-## Symbols
+## 11. Symbols
 
 * Should be written with lower case letter.
 * In case of more than one word, split them with `_`.
@@ -238,7 +251,7 @@
     :cnpj, :corporate_name   
     ```
 
-## Control Flow
+## 12. Control Flow
 
 * Use the two space indentation in control flow.
 * Leave one space from the operators, before and after.
