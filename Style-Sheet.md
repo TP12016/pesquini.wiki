@@ -258,7 +258,7 @@
 ## 12. Control Flow
 
 * Leave one space from the operators, before and after.
-* Align the `if`, `else`, etc.
+* Align the `if`, `else`, `unless` and `elsif`.
 
     ```Ruby
     if a.payments_sum == enterprise.payments_sum
