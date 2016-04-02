@@ -12,21 +12,21 @@
 ## Style Sheet
 ### Table of Contents
 
-* [Introduction](#introduction)
-* [Source Code Layout](#source-code-layout)
-* [Class](#class)
-* [Method](#method)
-* [Variables](#variables)
-* [Comments](#comments)
-* [Blocks](#blocks)
-* [Constant](#constant)
-* [Hashes](#hashes)
-* [Symbols](#symbols)
-* [Control Flow](#control-flow)
+1. [Introduction](#introduction)
+2. [Source Code Layout](#source-code-layout)
+3. [Class](#class)
+4. [Method](#method)
+5. [Variables](#variables)
+6. [Comments](#comments)
+7. [Blocks](#blocks)
+8. [Constant](#constant)
+9. [Hashes](#hashes)
+10. [Symbols](#symbols)
+11. [Control Flow](#control-flow)
 
 ## Introduction
   In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.
-  This document brings the style sheet standard, that will be followed on **Pesquini**.  
+  This document brings the style sheet standard, that will be followed on **Pesquini**. When developers use the same pattern,the reading and visibility of the source code is more organized, improving the experience of the developer.
 
 ## Source Code Layout
 * Use soft-tabs with a two space indent.
@@ -34,8 +34,6 @@
 * Never leave trailing whitespace.
 * Use `UTF-8` as the source file encoding.
 * Use two **spaces** per indentation level (aka soft tabs). No hard tabs.
-* Use one space before and after operators.
-* Use one space after commas.
 
   ```Ruby
   # bad - four spaces
