@@ -26,7 +26,7 @@
 
 ## Introduction
   In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.
-  This document brings the style sheet standard, that will be followed on *~Pesquini~*.  
+  This document brings the style sheet standard, that will be followed on **Pesquini**.  
 
 ## Source Code Layout
 * Use soft-tabs with a two space indent.
