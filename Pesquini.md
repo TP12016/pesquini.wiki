@@ -1,3 +1,4 @@
+![Pesquini](http://i1172.photobucket.com/albums/r571/Ygor_Galeno/pesquini_final_zpsdjyfhonn.png)
 # Pesquini
 
 ### Integrantes
