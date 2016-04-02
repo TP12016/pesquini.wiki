@@ -8,24 +8,24 @@
   >[4.1. Class name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#41-class-name)  
   >[4.2. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#42-spaces)  
 
-[5. Method](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#5-method)  
-  >[5.1. Method name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#51-method-name)  
-  >[5.2. Method argument](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#52-method-argument)  
-  >[5.3. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#53-spaces-1)  
+[5. Method](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#5-method)  
+  >[5.1. Method name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#51-method-name)  
+  >[5.2. Method argument](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#52-method-argument)  
+  >[5.3. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#53-spaces-1)  
 
-[6. Variables Name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#6-variable-name)  
-[7. Comments](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#7-comments)  
-  >[7.1. One line comment](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#71-one-line-comment)  
-  >[7.2. Multi-line comment](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#72-multi-line-comment)  
+[6. Variables Name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#6-variable-name)  
+[7. Comments](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#7-comments)  
+  >[7.1. One line comment](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#71-one-line-comment)  
+  >[7.2. Multi-line comment](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#72-multi-line-comment)  
 
-[8. Blocks](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#8-blocks)
-  >[8.1.One line Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#81-one-line-block))  
-  >[8.2. Multiple lines Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#82-multiple-lines-block)      
+[8. Blocks](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#8-blocks)
+  >[8.1.One line Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#81-one-line-block))  
+  >[8.2. Multiple lines Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#82-multiple-lines-block)      
    
-[9. Constant](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#9-constant)  
-[10. Hashes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#10-hashes)  
-[11. Symbols](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#11-symbols)  
-[12. Control Follow](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#12-control-flow)  
+[9. Constant](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#9-constant)  
+[10. Hashes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#10-hashes)  
+[11. Symbols](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#11-symbols)  
+[12. Control Follow](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#12-control-flow)  
 
 ## 1. Introduction
   In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.
