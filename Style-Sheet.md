@@ -1,8 +1,8 @@
 ## Style Sheet
 ### Table of Contents
 
-1. [Introduction](#introduction)
-2. [Source Code Layout](#source-code-layout)
+1. [Introduction](#introduction)(https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#1-introduction)
+2. [Source Code Layout](#source-code-layout)(https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#2-inspiration-of-standards)
 3. [Class](#class)
 4. [Method](#method)
 5. [Variables](#variables)
