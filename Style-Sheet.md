@@ -1,5 +1,5 @@
-## Style Sheet
-### Table of Contents
+# Style Sheet - Pesquini
+## Table of Contents
 
 [1. Introduction](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#1-introduction)  
 [2. Inspiration of Standards](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#2-inspiration-of-standards)  
