@@ -43,6 +43,8 @@
 * Never leave trailing whitespace.
 * Use `UTF-8` as the source file encoding.
 * Use two **spaces** per indentation level (aka soft tabs). No hard tabs.
+* Use one space before and after operators.
+* Use one space after commas.
 
   ```Ruby
   # bad - four spaces
