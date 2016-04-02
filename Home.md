@@ -12,6 +12,7 @@
 ## Style Sheet
 ### Table of Contents
 
+* [Introduction](#introduction)
 * [Source Code Layout](#source-code-layout)
 * [Class](#class)
 * [Method](#method)
@@ -22,7 +23,9 @@
 * [Hashes](#hashes)
 * [Symbols](#symbols)
 * [Control Flow](#control-flow)
-
+## Introduction
+  In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.
+  This document brings the style sheet standard, that will be followed by *Pesquini*  
 ## Source Code Layout
 * Use soft-tabs with a two space indent.
 * Keep lines fewer than 80 characters.
