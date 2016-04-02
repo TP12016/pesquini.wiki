@@ -28,11 +28,11 @@
 [12. Control Follow](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#12-control-flow)  
 
 ## 1. Introduction
-  In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.    
-  This document brings the style sheet standard, that will be followed on **Pesquini**. When developers use the same pattern,the reading and visibility of the source code is more organized, improving the experience of the developer.
+  <align="justify"> In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.         
+  <align="justify"> This document brings the style sheet standard, that will be followed on **Pesquini**. When developers use the same pattern,the reading and visibility of the source code is more organized, improving the experience of the developer.
 
 ## 2. Inspiration of Standards
-  Our choices for style sheet were based on several sources. The sources are: The stylish utilized by Ruby community, the book [Rails Tutorial](https://www.railstutorial.org/book), written by Michael Hartl, the book [Ruby Metaprogramming](https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2), written by Paolo Perrota, the book [The Rails 4 Way](http://www.amazon.com/Rails-Edition-Addison-Wesley-Professional-Ruby/dp/0321944275/ref=dp_ob_title_bk).
+  <align="justify"> Our choices for style sheet were based on several sources. The sources are: The stylish utilized by Ruby community, the book [Rails Tutorial](https://www.railstutorial.org/book), written by Michael Hartl, the book [Ruby Metaprogramming](https://pragprog.com/book/ppmetr2/metaprogramming-ruby-2), written by Paolo Perrota, the book [The Rails 4 Way](http://www.amazon.com/Rails-Edition-Addison-Wesley-Professional-Ruby/dp/0321944275/ref=dp_ob_title_bk).
 
 ## 3. Source Code Layout
 * Use soft-tabs with a two space indent.
