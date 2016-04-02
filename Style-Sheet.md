@@ -1,4 +1,7 @@
-# Style Sheet - Pesquini
+
+***
+# **Style Sheet - Pesquini**
+***
 ## Table of Contents
 
 [1. Introduction](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#1-introduction)  
@@ -271,3 +274,4 @@
     end
     ```   
   
+***
