@@ -1,12 +1,12 @@
 # Style Sheet - Pesquini
 ## Table of Contents
 
-[1. Introduction](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#1-introduction)  
-[2. Inspiration of Standards](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#2-inspiration-of-standards)  
-[3. Source Code Layout](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#source-code-layout)  
-[4. Class](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#4-class)    
-  >[4.1. Class name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#41-class-name)  
-  >[4.2. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#42-spaces)  
+[1. Introduction](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#1-introduction)  
+[2. Inspiration of Standards](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#2-inspiration-of-standards)  
+[3. Source Code Layout](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#source-code-layout)  
+[4. Class](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#4-class)    
+  >[4.1. Class name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#41-class-name)  
+  >[4.2. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#42-spaces)  
 
 [5. Method](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#5-method)  
   >[5.1. Method name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/_edit#51-method-name)  
