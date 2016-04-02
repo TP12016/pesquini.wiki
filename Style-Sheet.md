@@ -167,7 +167,7 @@
     ```
           
 ## 7. Comments
-### 7.1 One line comment
+### 7.1. One line comment
 
 * The comments should be written in english.
 * Comments in a single line should use `#`.
@@ -179,7 +179,7 @@
     require File.expand_path('../application', __FILE__)
     ```
 
-### 7.2 Multi-line comment
+### 7.2. Multi-line comment
 
 * Comments in over one line should use `=begin` and `=end`.
 * `=begin` and `=end` has to stay alone in the line.
@@ -204,7 +204,7 @@
     ```
 
 ## 8. Blocks
-### 8.1 One line Block
+### 8.1. One line Block
 
 * One line blocks should use keys to surround them.
 * Leave space between the instructions inside and out and the keys.
@@ -213,7 +213,7 @@
     it { should respond_to(:cnpj) }    
     ```   
 
-### 8.2 Multiple lines Block
+### 8.2. Multiple lines Block
 
 * Blocks with more than one line should start with `do` and close with `end`.
 * Maintain the two spaces indentation in the block scope.
