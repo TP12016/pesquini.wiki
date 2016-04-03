@@ -282,7 +282,7 @@
     # File: pesquini.rb
     # Purpose: Pesquini model
     # License: GPL v3.
-    # Pesquini group
+    # Pesquini group 6
     # FGA - UnB Faculdade de Engenharias do Gama - University of Brasilia
     ```
 
