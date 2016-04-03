@@ -267,6 +267,7 @@
 ## 13. Routes
 
 * The syntax of the routes must use the symbol =>
+
     ```Ruby     
      def render_not_found
     respond_to do |f|
