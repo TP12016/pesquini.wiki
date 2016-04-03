@@ -274,6 +274,18 @@
       flash[:error] = "Login ou senha invalidos!"
       render :new
     end
-    ```   
+    ```  
   
-***
+* Should not use `if` or `unless` in the end of the code line.
+
+    ```Ruby
+    # Do not use like this.
+    params[:q][:cnpj_eq] = params[:q][:corporate_name_cont] unless params[:q].nil?
+    ```  
+
+    ```Ruby
+    # Use like this.
+    unless params[:q].nil?
+      params[:q][:cnpj_eq] = params[:q][:corporate_name_cont]
+    end 
+    ```  
