@@ -28,8 +28,8 @@
 [10. Hashes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#10-hashes)  
 [11. Symbols](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#11-symbols)  
 [12. Control Follow](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#12-control-flow)  
-[13. Routes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#13-routes)
-[14. Header](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#14-header)     
+[13. Routes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#13-routes)    
+[14. Header](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#14-header)       
 [15. CSS Style](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#15-css-style)
 
 ## 1. Introduction
@@ -276,7 +276,7 @@
 
 ## 14. Header
 
-* The header always must have, file name, purpose file, license name, project name and the name of the college
+* The header always must have, file name, purpose file, license name, project name and the name of the university
     
     ```Ruby
     # File: pesquini.rb
