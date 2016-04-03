@@ -14,7 +14,6 @@
 [5. Method](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#5-method)  
   >[5.1. Method name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#51-method-name)  
   >[5.2. Method argument](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#52-method-argument)  
-  >[5.3. Spaces](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#53-spaces-1)  
 
 [6. Variables Name](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#6-variable-name)  
 [7. Comments](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#7-comments)  
@@ -29,6 +28,9 @@
 [10. Hashes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#10-hashes)  
 [11. Symbols](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#11-symbols)  
 [12. Control Follow](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#12-control-flow)  
+[13. Routes](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#13-routes)
+[14. Header](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#14-header)     
+[15. CSS Style](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#15-css-style)
 
 ## 1. Introduction
   <align="justify"> In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.         
@@ -43,8 +45,8 @@
 * Never leave trailing whitespace.
 * Use `UTF-8` as the source file encoding.
 * Use two **spaces** per indentation level (aka soft tabs). No hard tabs.
-* Use one space before and after operators.
-* Use one space after commas.
+* Use one space before and after operators.     
+* Use one space after commas.     
 
   ```Ruby
   # bad - four spaces
@@ -56,8 +58,7 @@
   def some_method
     do_something
   end
-  ```
-
+  ```        
 * Don't use `;` to separate statements and expressions. As a
   corollary - use one expression per line.
 
@@ -90,30 +91,6 @@
   FooError = Class.new(StandardError)
   ```
 
-* Jump one line to start the method or class scope, also do this in it's closure.
-
-    ```Ruby
-    # Do like this.
-    class UsersController < ApplicationController
-    
-      def new
-
-        @user = User.new
-
-      end
-
-    end
-    ```
-
-    ```Ruby
-    # Don't do like this.
-    class UsersController < ApplicationController
-      def new
-        @user = User.new
-      end
-    end
-    ```
-
 ## 4. Class
 
 ### 4.1. Class name
@@ -130,20 +107,19 @@
     class SanctionType
     ```
 
-### 4.2. Spaces
+### 4.2. Class Struct
 
-* In class scope, start giving two spaces to indentation.
+* Should always have a line break after class declaration,and one before the end of the class(last end).
+    ```Ruby
+    class UsersController < ApplicationController
+    
+    end
+
+    ```
+* Should always have a space before and after the inheritance class.
 
     ```Ruby
-    class UsersController < ApplicationController 
-
-      def new
-
-        @user = User.new
-
-      end
-
-    end
+    class UsersController < ApplicationController
     ```
 
 ## 5. Method
@@ -166,29 +142,11 @@
 ### 5.2. Method argument
 
 * Method argument should have space in between the parentheses.
+* If the function don't receive parameters, the parentheses will not be used.  
 * And none space between the method name and the parentheses of the argument.
 
     ```Ruby
     def self.enterprise_position( enterprise )
-    ```
-
-* Argument's name should also start with lowercase letter.
-* And split them with `_`, if it has more than one word.
-
-    ```Ruby
-    cookies.delete( :remember_token )
-    ```
-
-### 5.3. Spaces
-
-* Start the scope of a method giving two spaces to indentation.
-
-    ```Ruby
-    def new()
-
-      @user = User.new
-
-    end
     ```
 
 ## 6. Variable Name
@@ -304,18 +262,36 @@
       flash[:error] = "Login ou senha invalidos!"
       render :new
     end
-    ```  
-  
-* Should not use `if` or `unless` in the end of the code line.
+    ```
 
-    ```Ruby
-    # Do not use like this.
-    params[:q][:cnpj_eq] = params[:q][:corporate_name_cont] unless params[:q].nil?
-    ```  
+## 13. Routes
 
+* The syntax of the routes must use the symbol =>
+    ```Ruby     
+     def render_not_found
+    respond_to do |f|
+      f.html{ render :template => "errors/404", :status => 404 }
+    end
+    ```
+
+## 14. Header
+
+* The header always must have, file name, purpose file, license name, project name and the name of the college
+    
     ```Ruby
-    # Use like this.
-    unless params[:q].nil?
-      params[:q][:cnpj_eq] = params[:q][:corporate_name_cont]
-    end 
-    ```  
+    # File: pesquini.rb
+    # Purpose: Pesquini model
+    # License: GPL v3.
+    # Pesquini group
+    # FGA - UnB Faculdade de Engenharias do Gama - University of Brasilia
+    ```
+
+## 15. CSS style
+
+* Must have space before the braces   
+    ```Ruby
+           
+    user-new { padding 20px; }
+    ```
+* The same standard must be used in files .rb and .css
+***
