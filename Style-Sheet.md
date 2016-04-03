@@ -90,6 +90,30 @@
   FooError = Class.new(StandardError)
   ```
 
+* Jump one line to start the method or class scope, also do this in it's closure.
+
+    ```Ruby
+    # Do like this.
+    class UsersController < ApplicationController
+    
+      def new
+
+        @user = User.new
+
+      end
+
+    end
+    ```
+
+    ```Ruby
+    # Don't do like this.
+    class UsersController < ApplicationController
+      def new
+        @user = User.new
+      end
+    end
+    ```
+
 ## 4. Class
 
 ### 4.1. Class name
