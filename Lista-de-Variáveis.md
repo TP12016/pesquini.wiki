@@ -1,9 +1,10 @@
 ### Table of Contents
 
 * [App](#app)
+* [Model](#model)
+* [Helpers](#helpers)
 * [Controllers](#controllers)
 * [Parser](#parser)
-* [Spec](#spec)
 
 # App
 
