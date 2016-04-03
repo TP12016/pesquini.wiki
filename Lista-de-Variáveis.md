@@ -1,4 +1,4 @@
-### Table of Contents
+### Packages
 
 * [App](#app)
 * [Model](#model)
