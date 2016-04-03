@@ -135,10 +135,14 @@
 * In class scope, start giving two spaces to indentation.
 
     ```Ruby
-    class UsersController < ApplicationController
+    class UsersController < ApplicationController 
+
       def new
+
         @user = User.new
+
       end
+
     end
     ```
 
@@ -181,7 +185,9 @@
 
     ```Ruby
     def new()
+
       @user = User.new
+
     end
     ```
 
