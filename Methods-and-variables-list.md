@@ -5,6 +5,8 @@
 
 ## Application
 
+***
+
 ### Controller
 
 [Application Controller](https://github.com/TP12016/pesquini/wiki/application_controller)                 
@@ -18,8 +20,8 @@
 
 ### Helper
 
-[Application Helper](https://github.com/TP12016/pesquini/wiki/application_helper)
-[Session Helper](https://github.com/TP12016/pesquini/wiki/sessions_helper)
+[Application Helper](https://github.com/TP12016/pesquini/wiki/application_helper)                  
+[Session Helper](https://github.com/TP12016/pesquini/wiki/sessions_helper)                
 
 ### Model
 
@@ -37,8 +39,9 @@
 [Parser Controller](https://github.com/TP12016/pesquini/wiki/parser_controller)            
 [Parser Payment Controller](https://github.com/TP12016/pesquini/wiki/parser_payment_controller)        
 
-
+***
 ## RSpec
+***
 
 ### Model
 
@@ -46,6 +49,11 @@
 [User](https://github.com/TP12016/pesquini/wiki/user_spec)                
 [Payment](https://github.com/TP12016/pesquini/wiki/Payment_spec)             
 [Sanction Type](https://github.com/TP12016/pesquini/wiki/Sanction_type_spec)                
-[RSpec](https://github.com/TP12016/pesquini/wiki/RSpec)                
+
+### Helper
+
+
+[Application Helper](https://github.com/TP12016/pesquini/wiki/aplication_helper_spec)                 
+[Session Helper](https://github.com/TP12016/pesquini/wiki/session_helper_spec)                          
 
 ***
