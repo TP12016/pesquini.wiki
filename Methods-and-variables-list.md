@@ -5,7 +5,7 @@
 
 ## RSpec
 
-### Model
+### *Model*
 
 #### user_spec
 
@@ -16,16 +16,38 @@
 ##### Variable list
 
 * @user, @aux
+  
+    ```Ruby
+    @user = User.create(login: "teste_user", password:"password_teste")
+    @aux = User.create(login: "teste_123", password:"password_teste")
+    ```
 
 > Instance variables
 
 > Variable that is instantiated with the class User of file user.rb, and receives as parameters  login and password both are strings.         
 
-                                    
+##### Method list                    
 
+* This section of code verify if @user was created correctly 
+    
+    ```Ruby
+    it {
+      expect(@user).to respond_to(:login, :type, :password_confirmation, :password)
+    }
+    it {
+      expect(@user).to be_valid
+    }
+    ```
 
+* This method bellow does others methods
 
-### Helper
+    ```Ruby
+    describe 'attribute' do
+    # other methods
+    end
+    ```
+
+### *Helper*
 
 #### application_helper_spec
 
@@ -36,7 +58,7 @@
 * This class doesn't have variable
 
 ##### Method list
-* The methods bellow, do a unit test of class application_helper, with parameters notice, success, error and alert    
+* The methods bellow, does a unit test of class application_helper, with parameters notice, success, error and alert    
     ```Ruby        
 
     describe '#flash_class' do
@@ -63,10 +85,13 @@
 ##### Variable list
 * user 
 
+   ```Ruby
+   user = User.new(login: 'sanjaninha', password: 'sanjana123')
+   ``` 
+            
 > Local variable
 
 > Variable that is instantiated with the class User of file user.rb, and receives as parameters  login and password both are strings.                                 
-         
 
 ##### Method list
 
