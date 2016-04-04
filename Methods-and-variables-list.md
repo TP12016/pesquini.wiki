@@ -38,4 +38,7 @@
 [Parser Payment Controller](https://github.com/TP12016/pesquini/wiki/parser_payment_controller)        
 
 
+## RSpec
+
+[RSpec](https://github.com/TP12016/pesquini/wiki/RSpec)
 
