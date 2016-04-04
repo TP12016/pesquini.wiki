@@ -280,11 +280,13 @@
 * The header always must have, file name, purpose file, license name, project name and the name of the university
     
     ```Ruby
-    # File: pesquini.rb
-    # Purpose: Pesquini model
-    # License: GPL v3.
-    # Pesquini group 6
-    # FGA - UnB Faculdade de Engenharias do Gama - University of Brasilia
+    =begin
+    File: pesquini.rb
+    Purpose: Pesquini model
+    License: GPL v3.
+    Pesquini group 6
+    FGA - UnB Faculdade de Engenharias do Gama - University of Brasilia
+    =end 
     ```
 
 ## 15. CSS style
