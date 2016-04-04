@@ -9,3 +9,6 @@
 |Cristiano Costa de Sousa|10/44320|
 |Marcelo Martins|13/0143928|
 |Ygor Torres|13/0138302|
+
+- [Style Sheet](https://github.com/TP12016/pesquini/wiki/Style-Sheet)
+- [[Methods and variables list]]
