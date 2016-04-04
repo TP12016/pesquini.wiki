@@ -40,6 +40,12 @@
 
 ## RSpec
 
+### Model
+
+[Enterprise](https://github.com/TP12016/pesquini/wiki/Enterprise_spec)
+[User](https://github.com/TP12016/pesquini/wiki/user_spec)
+[Payment](https://github.com/TP12016/pesquini/wiki/Payment_spec)
+[Sanction Type](https://github.com/TP12016/pesquini/wiki/Sanction_type_spec)
 [RSpec](https://github.com/TP12016/pesquini/wiki/RSpec)
 
 ***
