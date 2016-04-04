@@ -3,6 +3,8 @@
     # Class that manipulates enterprises data.
     class EnterprisesController < ApplicationController
 
+### Method
+
     # Method that manipulates enterprises search.
     def index
     
