@@ -42,3 +42,4 @@
 
 [RSpec](https://github.com/TP12016/pesquini/wiki/RSpec)
 
+***
