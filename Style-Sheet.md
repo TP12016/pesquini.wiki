@@ -21,7 +21,7 @@
   >[7.2. Multi-line comment](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#72-multi-line-comment)  
 
 [8. Blocks](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#8-blocks)
-  >[8.1.One line Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#81-one-line-block))  
+  >[8.1.One line Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#81-one-line-block)  
   >[8.2. Multiple lines Block](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#82-multiple-lines-block)      
    
 [9. Constant](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#9-constant)  
