@@ -32,6 +32,10 @@
 [14. Header](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#14-header)       
 [15. CSS Style](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#15-css-style)
 
+[16. Operators](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#16-operators)
+
+[17. Exception](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#17-exception)
+
 ## 1. Introduction
   <align="justify"> In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.         
   <align="justify"> This document brings the style sheet standard, that will be followed on **Pesquini**. When developers use the same pattern,the reading and visibility of the source code is more organized, improving the experience of developers.
@@ -298,3 +302,29 @@
     ```
 * The same standard must be used in files .rb and .css
 ***
+
+## 16. Operators
+
+* Leave one space from the operators, before and after.
+
+    ```Ruby
+    return index + 1
+    
+    value = value * 100.0 / total
+    ```
+
+## 17. Exception
+
+* Use begin/rescue block to raise an exception.
+* Align begin and rescue and indent with two spaces the conditions.
+
+    ```Ruby
+    begin
+      check.save!
+      check 
+    rescue ActiveRecord::RecordInvalid
+      check = check.refresh!
+      check 
+    end
+    ```
+
