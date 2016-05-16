@@ -111,6 +111,9 @@
     class SanctionType
     ```
 
+* The class should have significant name, that suits its purpose.
+* And also put the description of the class in the file head.
+
 ### 4.2. Class Struct
 
 * Should always have a line break after class declaration,and one before the end of the class(last end).
@@ -127,9 +130,23 @@
     ```
 
 ## 5. Method
+
+* Comments about the method should use the API standard.
+* With the description of the method, parameters and return.
+
+    ```Ruby
+    # 
+    # Method that manipulates the payments to the enterprise.
+    # @param enterprise [String] keeps enterprises information.
+    # 
+    # @return [String] position of most payment enterprises.
+    def enterprise_payment_position( enterprise )
+    ```
+
 ### 5.1. Method name
 
 * Method's name should start with lower case letter.
+* Also use a significant name, to describe its purpose.
 * If it has more than one word, split them with `_`.
 
     ```Ruby
@@ -157,10 +174,19 @@
 
 * Variable name should start with lower case letter.
 * And if it's more than one word, split them with `_`.
+* Use significant names in variables.
 * Always initialize the variables.
 
     ```Ruby
     @current_user = user, @user = User.new
+    ```
+
+* Always comment the variable purpose and put inbetween `[]` its type, in the beginnig of the comment.
+* Comments about the variable shoud stay in the line above, not in the same line.
+
+    ```Ruby
+    # [String] receives enterprises payments.
+    payment_position = Enterprise.featured_payments
     ```
           
 ## 7. Comments
@@ -241,6 +267,7 @@
 ## 11. Symbols
 
 * Should be written with lower case letter.
+* Use signifcant name.
 * In case of more than one word, split them with `_`.
 
     ```Ruby
@@ -251,10 +278,13 @@
 
 * Leave one space from the operators, before and after.
 * Align the `if`, `else`, `unless` and `elsif`.
+* `If` condition should always be followed by an `else`, as a default behavior. 
 
     ```Ruby
-    if a.payments_sum == enterprise.payments_sum
-      return index + 1 
+    if total_sum.payments_sum == enterprise.payments_sum
+      return index + 1
+    else
+      # Nothing to do.
     end
     ```
 
@@ -327,4 +357,3 @@
       check 
     end
     ```
-
