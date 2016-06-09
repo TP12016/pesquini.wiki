@@ -36,6 +36,8 @@
 
 [17. Exception](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#17-exception)
 
+[18. Logging](https://github.com/TP12016/pesquini/wiki/Style-Sheet/#18-logging)
+
 ## 1. Introduction
   <align="justify"> In a software project, independent of your size, it's important be build very well. The building is split in some stages, style sheet(focus of this document), good programming practices like, good names for variables and methods, atomic operations, etc.         
   <align="justify"> This document brings the style sheet standard, that will be followed on **Pesquini**. When developers use the same pattern,the reading and visibility of the source code is more organized, improving the experience of developers.
@@ -357,3 +359,35 @@
       check 
     end
     ```
+
+* To treat method return will be raised an exception with a logger message to know the severity of the error.
+
+    ```Ruby
+    begin
+      unless text = text.gsub( ",", " " ).to_f()
+        logger.error("Payment value in wrong format: #{text}")
+      end
+    end  
+    rescue StandardError::ArgumentError
+      logger.error(" #{text}: " + Errno::EINVAL)
+    end
+    ```
+
+* The **Errno** module will display the type of erro raised.
+
+## 18. Logging
+
+* The ruby class Logger will be use to output messages about the code.
+* Below will be show the levels that can be use in the project.
+
+|Level|Description|
+|-----|-----------|
+|FATAL|An unhandleable error that results in a program crash.|
+|ERROR|A handleable error condition.|
+|WARN|A warning.|
+|INFO|Generic (useful) information about system operation.|
+|DEBUG|Low-level information for developers.|
+
+* The **error** level has to be evaluate to know when to treat the error.
+* The **fatal** level has to be treat immediately.
+
